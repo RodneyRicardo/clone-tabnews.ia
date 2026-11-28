@@ -14,9 +14,9 @@ export default function Confete() {
     // Remove o listener de resize quando a animação acaba.
     if (finalizado) return;
 
-    // Respeita quem prefere menos animações na tela.
+    // Respeita quem prefere menos animações na tela: sem tamanho definido,
+    // o componente não renderiza nada.
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setFinalizado(true);
       return;
     }
 

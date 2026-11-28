@@ -1,0 +1,10 @@
+# Arquivos gerados
+.next
+out
+build
+package-lock.json
+
+# Skills de agentes instaladas de terceiros
+.agents
+.claude
+skills-lock.json
